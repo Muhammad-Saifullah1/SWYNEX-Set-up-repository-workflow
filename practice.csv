@@ -1,0 +1,11 @@
+product_id,product_name,category,quantity,unit_price,availability
+P001,Laptop,Electronics,15,85000,Available
+P002,Mouse,Accessories,50,1500,Available
+P003,Keyboard,Accessories,30,2500,Available
+P004,Monitor,Electronics,12,32000,Available
+P005,USB Cable,Accessories,100,500,Available
+P006,Printer,Electronics,8,45000,Available
+P007,Headphones,Audio,25,3500,Available
+P008,Webcam,Accessories,18,6000,Available
+P009,Speaker,Audio,20,4500,Available
+P010,Router,Networking,10,7500,Available
